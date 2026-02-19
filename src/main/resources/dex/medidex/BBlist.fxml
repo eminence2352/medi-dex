@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TableView layoutX="54.0" layoutY="55.0" prefHeight="505.0" prefWidth="354.0">
+        <columns>
+          <TableColumn prefWidth="94.4000244140625" text="Serial" />
+            <TableColumn prefWidth="152.0" text="Mobile number" />
+          <TableColumn prefWidth="113.5999755859375" text="Name" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="sortByGenericOption" layoutX="452.0" layoutY="141.0" prefHeight="25.0" prefWidth="188.0" promptText="Sort By Blood" />
+      <ComboBox fx:id="sortByGenericOption1" layoutX="452.0" layoutY="195.0" prefHeight="25.0" prefWidth="188.0" promptText="Sort By District" />
+      <TextField fx:id="searchbar" layoutX="452.0" layoutY="87.0" prefHeight="32.0" prefWidth="188.0" promptText="Search" />
+   </children>
+</AnchorPane>
